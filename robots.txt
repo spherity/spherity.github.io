@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spherity.github.io/spherity-research/sitemap.xml
